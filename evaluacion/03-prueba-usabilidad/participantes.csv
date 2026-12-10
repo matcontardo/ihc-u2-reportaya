@@ -1,0 +1,6 @@
+id,genero,edad,rol,experiencia_planta,uso_celular,observacion
+P1,F,44,Operaria de temporada (línea 2),6 temporadas,"Android; WhatsApp, Facebook y videollamadas",
+P2,M,52,Operario de planta (línea 1),12 años,"Android; WhatsApp y llamadas",Usa lentes de lectura
+P3,F,27,Operaria de temporada (línea 2),2 temporadas,"Android; usa muchas apps (banco, delivery, redes)",
+P4,F,58,Operaria de temporada (línea 3),9 temporadas,"Android; solo WhatsApp y llamadas",Presbicia; no llevó lentes
+P5,M,35,Operario de línea / encargado de mesa (línea 2),5 años,"Android; WhatsApp, YouTube y apps del banco",
