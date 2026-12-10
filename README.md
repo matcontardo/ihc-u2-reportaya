@@ -1,12 +1,28 @@
 # ReportaYa 🔧: reporte de fallas para operarios de planta
 
-Trabajo grupal de la **Unidad 2** de *Interacción Humano Computador*, Ingeniería en Computación e Informática, Universidad Mayor.
+Trabajo grupal de las **Unidades 2 y 3** de *Interacción Humano Computador*, Ingeniería en Computación e Informática, Universidad Mayor.
 
 **ReportaYa** es una propuesta de app móvil para que los operarios de una planta de packing de fruta reporten la falla de una máquina en menos de un minuto (escaneando un código QR y respondiendo 3 preguntas con botones grandes) y puedan **seguir el estado de la reparación**, como si siguieran un pedido de delivery.
 
 👉 **Ver prototipo navegable:** https://matcontardo.github.io/ihc-u2-reportaya/prototipo/media-fidelidad/
 
 📄 **Resumen de la entrega:** [RESUMEN.md](RESUMEN.md)
+
+## Unidad 3: evaluación e iteración 🆕
+
+Evaluamos el prototipo con una evaluación heurística, una prueba de usabilidad con 5 operarios, métricas (éxito, tiempo, SEQ y SUS) y verificación de accesibilidad. Con los hallazgos priorizados construimos el prototipo **v3**.
+
+- 📂 **Evaluación completa:** [evaluacion/](evaluacion/)
+- 🧪 **Prototipo usado en la prueba (v2.1):** https://matcontardo.github.io/ihc-u2-reportaya/prototipo/v2.1-prueba/
+- ✨ **Prototipo iterado (v3):** https://matcontardo.github.io/ihc-u2-reportaya/prototipo/v3-iteracion/
+- 📄 **Informe Unidad 3:** [informe/](informe/)
+
+| Resultado clave | Valor |
+|---|---|
+| Éxito global | 86,7 % (13/15) |
+| T2 sin QR (punto débil) | 60 % de éxito · SEQ 4,0 |
+| SUS medio | 76,0 (meta 68) |
+| axe-core v2 → v3 | 92 → 0 incidencias |
 
 ## Integrantes
 
@@ -36,12 +52,16 @@ Trabajo grupal de la **Unidad 2** de *Interacción Humano Computador*, Ingenier�
 ihc-u2-reportaya/
 ├── README.md
 ├── RESUMEN.md                 # archivo resumen de la entrega
-├── docs/                      # un archivo por apartado + acuerdos + bitácora
+├── docs/                      # U2: un archivo por apartado + acuerdos + bitácora
 ├── diagramas/                 # .dot (Graphviz) y .png
+├── evaluacion/                # U3: planificación, heurística, prueba, métricas,
+│                              #     accesibilidad, análisis, priorización y rediseño
 ├── prototipo/
 │   ├── baja-fidelidad/        # bocetos alternativas A, B y C
-│   └── media-fidelidad/       # index.html navegable + capturas/
-└── informe/                   # informe final .docx
+│   ├── media-fidelidad/       # v2 navegable (U2) + capturas/
+│   ├── v2.1-prueba/           # v2 + corrección HE-07, usada en la prueba (U3)
+│   └── v3-iteracion/          # v3 con los cambios C1 a C7 (U3)
+└── informe/                   # informes U2 y U3 (.docx y .pdf)
 ```
 
 ## Cómo ver el prototipo en local
