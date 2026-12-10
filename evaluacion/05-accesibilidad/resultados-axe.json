@@ -1,0 +1,189 @@
+{
+ "media-fidelidad": {
+  "inicio": [
+   {
+    "id": "landmark-one-main",
+    "impacto": "moderate",
+    "nodos": 1
+   },
+   {
+    "id": "region",
+    "impacto": "moderate",
+    "nodos": 6
+   }
+  ],
+  "escanear": [
+   {
+    "id": "landmark-one-main",
+    "impacto": "moderate",
+    "nodos": 1
+   },
+   {
+    "id": "region",
+    "impacto": "moderate",
+    "nodos": 5
+   }
+  ],
+  "lista": [
+   {
+    "id": "landmark-one-main",
+    "impacto": "moderate",
+    "nodos": 1
+   },
+   {
+    "id": "region",
+    "impacto": "moderate",
+    "nodos": 8
+   }
+  ],
+  "confirmar": [
+   {
+    "id": "landmark-one-main",
+    "impacto": "moderate",
+    "nodos": 1
+   },
+   {
+    "id": "region",
+    "impacto": "moderate",
+    "nodos": 6
+   }
+  ],
+  "problema": [
+   {
+    "id": "landmark-one-main",
+    "impacto": "moderate",
+    "nodos": 1
+   },
+   {
+    "id": "region",
+    "impacto": "moderate",
+    "nodos": 5
+   }
+  ],
+  "gravedad": [
+   {
+    "id": "landmark-one-main",
+    "impacto": "moderate",
+    "nodos": 1
+   },
+   {
+    "id": "region",
+    "impacto": "moderate",
+    "nodos": 7
+   }
+  ],
+  "revisar": [
+   {
+    "id": "landmark-one-main",
+    "impacto": "moderate",
+    "nodos": 1
+   },
+   {
+    "id": "region",
+    "impacto": "moderate",
+    "nodos": 5
+   }
+  ],
+  "enviado": [
+   {
+    "id": "landmark-one-main",
+    "impacto": "moderate",
+    "nodos": 1
+   },
+   {
+    "id": "region",
+    "impacto": "moderate",
+    "nodos": 6
+   }
+  ],
+  "misreportes": [
+   {
+    "id": "landmark-one-main",
+    "impacto": "moderate",
+    "nodos": 1
+   },
+   {
+    "id": "region",
+    "impacto": "moderate",
+    "nodos": 8
+   }
+  ],
+  "detalle": [
+   {
+    "id": "landmark-one-main",
+    "impacto": "moderate",
+    "nodos": 1
+   },
+   {
+    "id": "region",
+    "impacto": "moderate",
+    "nodos": 7
+   }
+  ],
+  "responder": [
+   {
+    "id": "landmark-one-main",
+    "impacto": "moderate",
+    "nodos": 1
+   },
+   {
+    "id": "region",
+    "impacto": "moderate",
+    "nodos": 6
+   }
+  ],
+  "cerrado": [
+   {
+    "id": "landmark-one-main",
+    "impacto": "moderate",
+    "nodos": 1
+   },
+   {
+    "id": "region",
+    "impacto": "moderate",
+    "nodos": 5
+   }
+  ],
+  "reabierto": [
+   {
+    "id": "landmark-one-main",
+    "impacto": "moderate",
+    "nodos": 1
+   },
+   {
+    "id": "region",
+    "impacto": "moderate",
+    "nodos": 5
+   }
+  ]
+ },
+ "v3-iteracion": {
+  "inicio": [],
+  "escanear": [],
+  "lista": [],
+  "confirmar": [],
+  "problema": [],
+  "gravedad": [],
+  "revisar": [],
+  "enviado": [],
+  "misreportes": [],
+  "detalle": [],
+  "responder": [],
+  "cerrado": [],
+  "reabierto": []
+ },
+ "teclado_v3": [
+  "Tab -> BUTTON | 📷 Reportar una falla",
+  "Enter -> H1 | Escanear máquina",
+  "Tab -> BUTTON | (Prototipo) Simular lectura del QR",
+  "Tab -> BUTTON | 📋 Elegir la máquina de una lista",
+  "Enter -> H1 | Elegir máquina",
+  "Tab -> BUTTON | 🛞 Cinta de entrada Inicio de la línea, ",
+  "Enter -> H2 | ¿Es esta la máquina?",
+  "Tab -> BUTTON | Sí, es esta",
+  "Enter -> H2 | ¿Qué le pasa?",
+  "Tab -> BUTTON | 🔌 No enciende",
+  "Tab -> BUTTON | 🔊 Ruido extraño",
+  "Enter -> BUTTON | 🔊 Ruido extraño"
+ ]
+}

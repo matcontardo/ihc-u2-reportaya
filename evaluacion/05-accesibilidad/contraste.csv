@@ -1,0 +1,23 @@
+Texto principal;#1c1c1c;#f4f4f1;15.47;4.5;Cumple
+Texto gris secundario (14-15 px);#5c5c5c;#f4f4f1;6.07;4.5;Cumple
+Texto gris sobre tarjeta blanca;#5c5c5c;#ffffff;6.69;4.5;Cumple
+Título blanco sobre encabezado verde;#ffffff;#1f6f43;6.15;4.5;Cumple
+Botón primario (blanco sobre verde);#ffffff;#1f6f43;6.15;4.5;Cumple
+Botón secundario (verde sobre blanco);#1f6f43;#ffffff;6.15;4.5;Cumple
+Enlace azul (btn-texto) sobre fondo;#1c4f8c;#f4f4f1;7.48;4.5;Cumple
+Chip rojo;#b3261e;#fbe4e2;5.38;4.5;Cumple
+Chip amarillo 'Técnico en camino';#8a5a00;#fff1cc;5.28;4.5;Cumple
+Chip verde 'Reparado';#1f6f43;#e3f1e8;5.28;4.5;Cumple
+Chip azul '1 en curso';#1c4f8c;#e2ecf8;6.91;4.5;Cumple
+Mensaje de error;#b3261e;#fbe4e2;5.38;4.5;Cumple
+Aviso azul (texto);#1c1c1c;#e2ecf8;14.27;4.5;Cumple
+Borde de tarjetas/opciones no elegidas;#c9c9c9;#ffffff;1.66;3.0;No cumple
+Borde de opciones vs fondo de pantalla;#c9c9c9;#f4f4f1;1.50;3.0;No cumple
+Barra de pasos pendiente;#c9c9c9;#f4f4f1;1.50;3.0;No cumple
+Barra de pasos hecha;#1f6f43;#f4f4f1;5.58;3.0;Cumple
+Franja gravedad amarilla;#d99a00;#ffffff;2.45;3.0;No cumple
+Franja gravedad gris;#888888;#ffffff;3.54;3.0;Cumple
+Franja gravedad roja;#b3261e;#ffffff;6.54;3.0;Cumple
+Borde 'Volver' (blanco 60%) sobre verde;#a5c5b4;#1f6f43;3.29;3.0;Cumple
+Borde opción elegida (verde) vs blanco;#1f6f43;#ffffff;6.15;3.0;Cumple
+Borde punteado foto/audio;#5c5c5c;#ffffff;6.69;3.0;Cumple
